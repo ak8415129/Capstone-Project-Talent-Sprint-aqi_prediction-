@@ -6,10 +6,9 @@
 
 | Deployment | Link | What It Runs | Best Used For |
 | --- | --- | --- | --- |
-| **GitHub Pages (Demo & Slides)** | `[Open GitHub Pages Demo](YOUR_GITHUB_PAGES_URL)` | Standalone `seeing_the_air_presentation.html` (browser 300-tree photo model, Dec 2026 & monthly date predictions, Gemini Demo Mode, 12-slide presentation) | Live presentations, always-on demo, zero cold starts |
-| **Render (Full Python App)** | `[Open Render Web App](YOUR_RENDER_URL)` | `app.py` (Gradio + scikit-learn `aqi_app_bundle.joblib` + live Gemini / Groq API) | Live date prediction for any date + live LLM chat |
+| **GitHub Pages (Demo & Slides)** | `https://ak8415129.github.io/Capstone-Project-Talent-Sprint-aqi_prediction-/` | Standalone `seeing_the_air_presentation.html` (browser 300-tree photo model, Dec 2026 & monthly date predictions, Gemini Demo Mode, 12-slide presentation) | Live presentations, always-on demo, zero cold starts |
+| **Render (Full Python App)** | `https://aqi-prediction-gzup.onrender.com/` | `app.py` (Gradio + scikit-learn `aqi_app_bundle.joblib` + live Gemini / Groq API) | Live date prediction for any date + live LLM chat |
 
-*(Replace `YOUR_GITHUB_PAGES_URL` and `YOUR_RENDER_URL` above with your live deployment URLs.)*
 
 ---
 
