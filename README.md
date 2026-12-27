@@ -160,7 +160,7 @@ Machine learning models require numeric vectors rather than raw city names, date
 
 ### Photo Model Features (15 Numeric Inputs on 224 x 224 RGB Images)
 
-Every photo is converted to RGB and resized to **224 x 224 pixels**, then summarized into **14 physics-inspired haze cues** plus **1 city-month CPCB prior**:
+Every photo that is shown converted to RGB and resized to **224 x 224 pixels**, then summarized into **14 physics-inspired haze cues** plus **1 city-month CPCB prior**:
 
 | Group | Count | Exact Features | What Haze Does |
 | --- | --- | --- | --- |
